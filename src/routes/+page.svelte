@@ -1,9 +1,1 @@
-<script>
-	import { resolve } from '$app/paths';
-</script>
-
-<main>
-	<h1>MLAI framework sandbox</h1>
-	<p>A website used to verify one-click article preparation.</p>
-	<a href={resolve('/blog/[[slug]]', {}) + '/'}>Blog</a>
-</main>
+<main><h1>MLAI framework sandbox</h1><p>A website used to verify one-click article preparation.</p></main>
